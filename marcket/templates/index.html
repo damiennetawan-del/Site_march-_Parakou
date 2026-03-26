@@ -1,0 +1,656 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Projet de formation</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="{% static 'img/favicon.ico' %}" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;700&family=Work+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="{% static 'lib/animate/animate.min.css' %}" rel="stylesheet">
+    <link href="{% static 'lib/lightbox/css/lightbox.min.css' %}" rel="stylesheet">
+    <link href="{% static 'lib/owlcarousel/assets/owl.carousel.min.css' %}" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-dark position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
+            <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+                <h2 class="mb-0 text-primary text-uppercase"><i class="fa-regular fa-face-smile me-1"></i>Arzèkè</h2>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav mx-auto p-4 p-lg-0">
+                    <a href="#header-carousel" class="nav-item nav-link active">Accueil</a>
+                    <a href="#histoire-marche" class="nav-item nav-link">À propos</a>
+                    <a href="#services" class="nav-item nav-link">Services</a>
+                    <a href="#images" class="nav-item nav-link">Images</a>
+                    <a href="#jours ouvrables" class="nav-item nav-link">Contact</a>
+                </div>
+               
+            </div>
+        </nav>
+
+        <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="{% static 'img/11.jpeg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <div class="title mx-5 px-5 animated slideInDown">
+                            <div class="title-center">
+                                <h5>Bienvenu</h5>
+                                <h1 class="display-1">Marché Arzèkè de Parakou</h1>
+                            </div>
+                        </div>
+                        <p class="fs-5 mb-5 animated slideInDown">Le coeur battant du commerce au Nord Bénin.</p>
+                        <a href="#!" class="btn btn-outline-primary border-2 py-3 px-5 animated slideInDown">Découvrir le marché</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="{% static 'img/11.jpeg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <div class="title mx-5 px-5 animated slideInDown">
+                            <div class="title-center">
+                                <h5>Bienvenu</h5>
+                                <h1 class="display-1">Marché Arzèkè de Parakou</h1>
+                            </div>
+                        </div>
+                        <p class="fs-5 mb-5 animated slideInDown">Le coeur battant du commerce au Nord Bénin.</p>
+                        <a href="#!" class="btn btn-outline-primary border-2 py-3 px-5 animated slideInDown">Découvrir le marché</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- About Start -->
+        <div class="container-fluid bg-secondary">
+        <div id="histoire-marche">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-7 pb-0 pb-lg-5 py-5">
+                    <div class="pb-0 pb-lg-5 py-5">
+                        <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="title-left">
+                                <h5>Histoire</h5>
+                                <h1>Pourquoi le marché Arzèkè</h1>
+                            </div>
+                        </div>
+                        <p class="mb-4 wow fadeInUp" data-wow-delay="0.2s">Situé au carrefour stratégique de l'Afrique de l'Ouest
+                            , le marché Arzèkè<br>
+                             dont le nom signifie "Prospérité" en langue Dendi, est bien plus qu'un<br>
+                            centre commercial: c'est l'âme économique du Nord-Bénin.<br><br>
+                            Son histoire est celle d'une métamorphose réussie. Ancien point de<br> rencontre
+                             informel pour les caravanes
+                             de commerçants nigériens, burkinabés<br> et nigérians, il a été totalement
+                             modernisé à la fin des années 90 pour devenir un complexe structuré et imposant.<br><br>
+                             Aujourd'hui, Arzèkè est le deuxième plus grand marché du pays. Véritable carrefour multiculturel, il brasse
+                              chaque jour des milliers de visiteurs et une diversité de produits uniques : du célèbre fromage
+                               Wagashi aux textiles artisanaux, en passant par les produits manufacturés. Entre tradition et modernité, Arzèkè
+                              demeure le symbole d'une ville dynamique, ouverte sur le monde et résolument tournée vers l'avenir.
+                        </p><br><br>
+                       
+                        <div class="row wow fadeInUp" data-wow-delay="0.4s">
+                            <div class="col-6">
+                                <a href="#!" class="btn btn-outline-primary border-2 py-3 w-100">Cliquez ici</a>
+                            </div>
+                            <div class="col-6">
+                                <a href="about.html" class="btn btn-primary py-3 w-100">A propos</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.5s">
+                    <img class="img-fluid" src="{% static 'img/2.jpeg' %}" style="height: 400px; object-fit: cover;padding:5%;" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Service Start -->
+    <div id="services" class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="text-center">
+                <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="title-center">
+                        <h5>Produits</h5>
+                        <h1>Des articles divers</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="service-item service-item-left">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5">
+                        <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
+                            <img class="img-fluid rounded-circle" src="{% static 'img/10.jpeg' %}"style="height:300px" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-text px-5 px-md-0 py-md-5 wow fadeInRight" data-wow-delay="0.5s">
+                            <h3 class="text-uppercase">Les condiments</h3>
+                            <p class="mb-4">Au marché Arzèkè, trouvez tous les condiments essentiels
+                                 pour vos plats : piments, gingembre, ail, poivre, sel et feuilles
+                                  aromatiques locales. Que ce soit pour relever vos sauces ou parfumer
+                                   vos soupes, nos vendeurs vous offrent des produits frais et
+                                    savoureux, pour des recettes authentiques du Bénin.</p>
+                            <a class="btn btn-outline-primary border-2 px-4" href="#!">Voir plus <i
+                                    class="fa fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="service-item service-item-right">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5 order-md-1 text-md-end">
+                        <div class="service-img p-5 wow fadeInLeft" data-wow-delay="0.2s">
+                            <img class="img-fluid rounded-circle" src="{% static 'img/tissus.jpg' %}" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-text px-5 px-md-0 py-md-5 text-md-end wow fadeInLeft" data-wow-delay="0.5s">
+                            <h3 class="text-uppercase">Les tissus</h3>
+                            <p class="mb-4">Découvrez une vaste sélection de tissus et pagnes colorés
+                                 pour toutes vos créations. Des wax traditionnels aux tissus modernes, nos
+                                  vendeurs proposent des étoffes de qualité pour la mode, les cérémonies et
+                                 le quotidien. Laissez libre cours à votre créativité et trouvez le tissu parfait
+                                  pour chaque projet.</p>
+                            <a class="btn btn-outline-primary border-2 px-4" href="#!">Voir plus <i
+                                    class="fa fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="service-item service-item-left">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5">
+                        <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
+                            <img class="img-fluid rounded-circle" src="{% static 'img/vivriers.jpg' %}" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-text px-5 px-md-0 py-md-5 wow fadeInRight" data-wow-delay="0.5s">
+                            <h3 class="text-uppercase">Céréales</h3>
+                            <p class="mb-4">Retrouvez toutes les céréales essentielles pour vos
+                                 repas : maïs, mil, sorgho, riz et bien d’autres. Fraîches et de
+                                  qualité, elles sont proposées par nos vendeurs locaux pour vos
+                                   préparations quotidiennes, vos plats traditionnels ou vos recettes
+                                    créatives.</p>
+                            <a class="btn btn-outline-primary border-2 px-4" href="#!">Voir plus <i
+                                    class="fa fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="service-item service-item-right">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5 order-md-1 text-md-end">
+                        <div class="service-img p-5 wow fadeInLeft" data-wow-delay="0.2s">
+                            <img class="img-fluid rounded-circle" src="{% static 'img/vet.jpg' %}"style="height:300px;width: 400px;" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-text px-5 px-md-0 py-md-5 text-md-end wow fadeInLeft" data-wow-delay="0.5s">
+                            <h3 class="text-uppercase">Tenues</h3>
+                            <p class="mb-4">Découvrez un large choix de vêtements
+                                 pour hommes et femmes. Des tenues traditionnelles aux
+                                  habits modernes, nos vendeurs proposent des articles de
+                                   qualité pour toutes les occasions : cérémonie, travail
+                                    ou quotidien. Trouvez le style qui vous ressemble et profitez
+                                     de la richesse de la mode locale.</p>
+                            <a class="btn btn-outline-primary border-2 px-4" href="#!">Voir plus <i
+                                    class="fa fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="service-item service-item-left">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5">
+                        <div class="service-img p-5 wow fadeInRight" data-wow-delay="0.2s">
+                            <img class="img-fluid rounded-circle" src="{% static 'img/sac.jpg' %}"style="height:300px;width: 400px;" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="service-text px-5 px-md-0 py-md-5 wow fadeInRight" data-wow-delay="0.5s">
+                            <h3 class="text-uppercase">Sac à main et chaussures</h3>
+                            <p class="mb-4">Trouvez une large sélection de sacs à main et chaussures
+                                 pour tous les goûts. Que vous recherchiez le style, le confort ou la
+                                  qualité, nos vendeurs locaux proposent des articles tendance pour
+                                   hommes et femmes, parfaits pour compléter votre tenue au quotidien
+                                    ou pour les grandes occasions.</p>
+                            <a class="btn btn-outline-primary border-2 px-4" href="#!">Voir plus <i
+                                    class="fa fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+    </div>
+    <!-- Service End -->
+    <!-- Banner Start -->
+    <!-- Banner End -->
+    <!-- Team Start -->
+    <div id="images" class="container-fluid py-1">
+        <div class="container py-5">
+            <div class="text-center">
+                <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="title-center">
+                        <h5>Galerie</h5>
+                        <h1>Quelques images du marché</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/3.jpeg' %}"style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">1</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/1.jpeg' %}"style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">2</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/5.jpeg' %}" style="height:250px;width:100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">3</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/pim.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">4</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/pagnes.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">5</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/en poudre.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">6</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/h.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">7</h5>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/6.jpeg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                                
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">8</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/7.jpeg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">9</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/étalage.jpg' %}" style="height:250px;width:100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">10</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/ess.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">11</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/9.jpeg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">12</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/bij.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">13</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/haricots.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">14</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/lessi.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">15</h5>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="team-body">
+                            <div class="team-before">
+                                <span>Age</span>
+                                
+                            </div>
+                            <img class="img-fluid" src="{% static 'img/f.jpg' %}" style="height:250px;width: 100%;" alt="">
+                            <div class="team-after">
+                                <span>22</span>
+                               
+                            </div>
+                        </div>
+                        <a class="team-name" href="#">
+                            <h5 class="text-uppercase mb-0">16</h5>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+
+    <!-- Testimonial Start -->
+    <div id="jours ouvrables" class="container-fluid py-5 bg-secondary">
+        <div class="container py-5">
+            <div class="text-center">
+                <div class="title wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="title-center">
+                        <h5>C'était juste un aperçu</h5>
+                        <h1>Le marché de Parakou s'anime tous les samedis</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.3s">
+                <h3>Mais vous pouvez passez quand vous voulez ! Faites un tour voir les articles
+                     de nos commerçants.</h3>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-5">
+            <a href="index.html">
+                <h1 class="display-4 mb-3 text-white text-uppercase"><i
+                        class="fa-regular fa-face-smile me-1"></i>Arzèkè</h1>
+            </a>
+            <div class="d-flex justify-content-center mb-4">
+               
+                <a class="btn btn-lg-square btn-outline-primary border-2 m-1" href="#!"><i
+                        class="fab fa-facebook-f"></i></a>
+
+            </div>
+            <p>&copy; <a class="border-bottom" href="#">Your Site Name</a>, All Right Reserved.</p>
+
+            <!--/*** The author’s attribution link must remain intact in the template. ***/-->
+            <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
+            <p class="mb-0">Designed By <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>. Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>.</p>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-outline-primary border-2 btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'lib/wow/wow.min.js' %}"></script>
+    <script src="{% static 'lib/easing/easing.min.js' %}"></script>
+    <script src="{% static 'lib/waypoints/waypoints.min.js' %}"></script>
+    <script src="{% static 'lib/owlcarousel/owl.carousel.min.js' %}"></script>
+    <script src="{% static 'lib/lightbox/js/lightbox.min.js' %}"></script>
+
+    <!-- Template Javascript -->
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+
+</html>
